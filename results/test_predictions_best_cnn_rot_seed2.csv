@@ -1,0 +1,9 @@
+video,true,pred,confidence,windows,p_Bass,p_Drum,p_Guitar,p_Key
+B3,Bass,Guitar,0.50,19,0.16,0.21,0.50,0.13
+B8,Bass,Guitar,0.42,24,0.09,0.41,0.42,0.07
+D1,Drum,Key,0.40,15,0.00,0.33,0.27,0.40
+D4,Drum,Key,0.86,26,0.00,0.05,0.09,0.86
+G4,Guitar,Bass,0.95,19,0.95,0.05,0.01,0.00
+G9,Guitar,Guitar,0.84,16,0.01,0.14,0.84,0.01
+K10,Key,Guitar,0.51,26,0.18,0.20,0.51,0.12
+K7,Key,Guitar,0.79,19,0.00,0.00,0.79,0.21

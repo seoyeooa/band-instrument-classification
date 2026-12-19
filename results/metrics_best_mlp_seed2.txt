@@ -1,0 +1,13 @@
+window_acc 0.3354
+video_acc 0.5000
+
+class    precision  recall  f1     support
+Bass          0.55    0.74   0.63       43
+Drum          0.00    0.00   0.00       41
+Guitar        0.16    0.37   0.22       35
+Key           0.67    0.22   0.33       45
+
+[[32  0  6  5]
+ [ 0  0 41  0]
+ [20  2 13  0]
+ [ 6  8 21 10]]

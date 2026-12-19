@@ -1,0 +1,48 @@
+0 baseline MLP                   window acc 0.255 ± 0.056 (0.191, 0.288, 0.286)  clips correct 1/3/3 of 12
+1 upper body + normalize (MLP)   window acc 0.304 ± 0.098 (0.355, 0.191, 0.366)  clips correct 3/2/3 of 12
+2 1D CNN (final)                 window acc 0.231 ± 0.044 (0.188, 0.276, 0.228)  clips correct 2/3/2 of 12
+3 camera angle alignment (CNN)   window acc 0.354 ± 0.032 (0.317, 0.371, 0.374)  clips correct 5/5/5 of 12
+
+best_mlp.pth  (seed 42)
+class    precision  recall  f1     support
+Bass          0.31    0.47   0.37      232
+Drum          0.00    0.00   0.00      174
+Guitar        0.11    0.29   0.16      196
+Key           0.00    0.00   0.00      258
+[[108   0 124   0]
+ [ 98   0  76   0]
+ [140   0  56   0]
+ [  1   0 257   0]]
+
+best_mlp_upper.pth  (seed 42)
+class    precision  recall  f1     support
+Bass          0.24    0.41   0.30      232
+Drum          1.00    0.01   0.01      174
+Guitar        0.24    0.38   0.29      196
+Key           0.86    0.52   0.65      258
+[[ 96   0 136   0]
+ [131   1  21  21]
+ [122   0  74   0]
+ [ 49   0  75 134]]
+
+best_cnn.pth  (seed 42)
+class    precision  recall  f1     support
+Bass          0.20    0.38   0.26      232
+Drum          0.00    0.00   0.00      174
+Guitar        0.18    0.37   0.24      196
+Key           1.00    0.00   0.01      258
+[[ 88   0 144   0]
+ [144   0  30   0]
+ [123   0  73   0]
+ [ 90   0 167   1]]
+
+best_cnn_rot.pth  (seed 42)
+class    precision  recall  f1     support
+Bass          0.41    0.81   0.55      232
+Drum          1.00    0.24   0.38      174
+Guitar        0.12    0.22   0.15      196
+Key           0.00    0.00   0.00      258
+[[189   0  43   0]
+ [102  41  31   0]
+ [153   0  43   0]
+ [ 15   0 243   0]]
